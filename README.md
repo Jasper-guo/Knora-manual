@@ -93,7 +93,7 @@ git status --short CHANGELOG.md
 ```bash
 git switch main
 git pull --ff-only
-git switch -c ch06-6.10-调试流程
+git switch -c ch06-6.11-调试流程
 ```
 
 分支名使用「章-小节-改动」，例如 `ch03-3.2-数据表上传`。每位同事从最新 `main` 建自己的分支，不复用他人的任务分支。直接推送仓库需要协作者权限；没有权限时使用 fork + Pull Request。
@@ -143,7 +143,7 @@ git diff --stat
 
 ```bash
 git add <本章文件> <本章新增或替换的图片> CHANGELOG.md
-git commit -m "更新第6章6.10调试流程"
+git commit -m "更新第6章6.11调试流程"
 git push -u origin <你的分支名>
 ```
 
